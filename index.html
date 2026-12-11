@@ -1,29 +1,88 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sync Seller</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SyncSeller - Seller Dashboard</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="shell">
-    <aside>
-      <div class="brand">Sync Seller</div>
-<nav aria-label="Main navigation">
-        <a href="#home">🏠 Home</a>
-        <a href="#products">📦 Products</a>
-        <a href="#inventory">📊 Inventory</a>
-        <a href="#messages">💬 Messages</a>
-        <a href="#marketplaces">🔗 Marketplaces</a>
+
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-icon"><i data-lucide="layers"></i></div>
+        <span>SyncSeller</span>
+      </div>
+
+      <div class="nav-label">SELLER MENU</div>
+
+      <nav class="navigation" aria-label="Seller navigation">
+        <a href="#dashboard" class="nav-link active" data-page="dashboard">
+          <i data-lucide="layout-dashboard"></i><span>Dashboard</span>
+        </a>
+        <a href="#products" class="nav-link" data-page="products">
+          <i data-lucide="package"></i><span>Products</span>
+        </a>
+        <a href="#inventory" class="nav-link" data-page="inventory">
+          <i data-lucide="boxes"></i><span>Inventory</span>
+        </a>
+        <a href="#orders" class="nav-link" data-page="orders">
+          <i data-lucide="shopping-cart"></i><span>Orders</span>
+        </a>
+        <a href="#inbox" class="nav-link" data-page="inbox">
+          <i data-lucide="message-square"></i><span>Inbox</span>
+          <span class="nav-badge" id="messageBadge">2</span>
+        </a>
+        <a href="#platforms" class="nav-link" data-page="platforms">
+          <i data-lucide="refresh-cw"></i><span>Platform / Sync Status</span>
+        </a>
       </nav>
+
+      <div class="sidebar-bottom">
+        <div class="help-card">
+          <i data-lucide="life-buoy"></i>
+          <strong>Need help?</strong>
+          <p>Manage your seller workspace with ease.</p>
+        </div>
+        <div class="profile">
+          <div class="avatar">SS</div>
+          <div>
+            <strong>Demo Seller</strong>
+            <small>Seller Account</small>
+          </div>
+          <i data-lucide="chevron-down"></i>
+        </div>
+      </div>
     </aside>
-    <main>
-      <h1 id="title"></h1>
-      <p id="text"></p>
-      <section id="content"></section>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
+          <i data-lucide="menu"></i>
+        </button>
+        <div class="breadcrumb">Seller Desk <span>/</span> <strong id="breadcrumb">Dashboard</strong></div>
+        <div class="top-actions">
+          <span class="online"><span></span> Demo workspace</span>
+          <button class="icon-btn" aria-label="Notifications"><i data-lucide="bell"></i></button>
+          <div class="avatar small">SS</div>
+        </div>
+      </header>
+
+      <section class="page-content" id="pageContent"></section>
+
+      <footer class="footer">
+        © 2026 SyncSeller. Multi-Platform Seller Management Dashboard.
+      </footer>
     </main>
   </div>
+
+  <div class="toast-container" id="toastContainer"></div>
+
   <script src="script.js"></script>
 </body>
 </html>
