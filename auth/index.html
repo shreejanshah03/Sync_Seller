@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sync Seller</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="auth" class="card">
+    <h1>Sync Seller</h1>
+    <p class="note">Demo only. Use made-up details; nothing is sent or saved.</p>
+
+    <form id="login">
+      <h2>Log in</h2>
+      <label for="l-email">Email</label>
+      <input id="l-email" type="email" value="demo@seller.test" required autocomplete="off">
+      <label for="l-pass">Password</label>
+      <input id="l-pass" type="password" value="demo1234" required autocomplete="new-password">
+      <button type="submit">Log in</button>
+      <button type="button" id="demo" class="secondary">Continue with demo account</button>
+      <p>New seller? <button type="button" class="link" data-show="signup">Create an account</button></p>
+    </form>
+
+    <form id="signup" hidden>
+      <h2>Create an account</h2>
+      <label for="s-shop">Shop name</label>
+      <input id="s-shop" value="Demo Store" required autocomplete="off">
+      <label for="s-email">Email</label>
+      <input id="s-email" type="email" value="demo@seller.test" required autocomplete="off">
+      <label for="s-pass">Password (6 characters or more)</label>
+      <input id="s-pass" type="password" value="demo1234" minlength="6" required autocomplete="new-password">
+      <button type="submit">Create account</button>
+      <p>Already registered? <button type="button" class="link" data-show="login">Log in</button></p>
+    </form>
+  </main>
+
+  <main id="dashboard" class="card" hidden>
+    <h1 id="welcome" tabindex="-1">Dashboard</h1>
+    <p id="message" role="status"></p>
+    <p>This is a simulated session. No real authentication took place.</p>
+    <button type="button" id="logout">Log out</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
