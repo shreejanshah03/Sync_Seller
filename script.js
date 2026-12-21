@@ -161,7 +161,7 @@ function productTable(list) {
               <td><strong>${p.name}</strong></td>
               <td>${p.category}</td>
               <td>${money(p.price)}</td>
-              <td>${p.stock}</td>
+              <td><strong>${p.stock} units</strong></td>
             </tr>
           `).join("")}
         </tbody>
